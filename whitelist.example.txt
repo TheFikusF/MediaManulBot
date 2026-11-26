@@ -1,0 +1,2 @@
+# Copy this file to whitelist.txt and add one numeric Telegram user ID per line.
+# Use user IDs, not usernames or group chat IDs. An empty whitelist denies all users.

@@ -1,0 +1,14 @@
+[Unit]
+Description=MediaManulBot Telegram bot
+
+[Service]
+Type=exec
+WorkingDirectory=/absolute/path/to/media-display-bot
+ExecStart="/absolute/path/to/media-display-bot/bin/Release/net10.0/linux-x64/publish/MediaManulBot"
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target
